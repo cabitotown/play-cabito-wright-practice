@@ -1,0 +1,23 @@
+{
+  "name": "play-cabito-wright-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cabitotown/play-cabito-wright-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cabitotown/play-cabito-wright-practice/issues"
+  },
+  "homepage": "https://github.com/cabitotown/play-cabito-wright-practice#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
