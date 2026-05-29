@@ -1,8 +1,7 @@
 import {expect, test} from '@playwright/test';
 import { defineConfig } from '@playwright/test';
 import dotenv from 'dotenv';
-import { homedir } from 'os';
-import path from 'path';
+
 
 dotenv.config({path:'./.env'}); // Load .env file
 
